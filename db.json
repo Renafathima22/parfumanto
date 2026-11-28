@@ -1,0 +1,1049 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "Demo User",
+      "email": "demo@parfumanto.com",
+      "password": "demo1234",
+      "phone": "",
+      "address": ""
+    },
+    {
+      "username": "rena",
+      "email": "renakp20077@gmail.com",
+      "password": "123456",
+      "phone": "",
+      "address": "",
+      "id": 2
+    },
+    {
+      "username": "lena",
+      "email": "lena20077@gmail.com",
+      "password": "123321",
+      "phone": "",
+      "address": "",
+      "id": 3
+    },
+    {
+      "username": "hiba",
+      "email": "hiba@gmail.com",
+      "password": "345543",
+      "phone": "908909887",
+      "address": "kakencheery , kozhikode,56789",
+      "id": 4
+    },
+    {
+      "username": "rena fathima",
+      "email": "rena@gmail.com",
+      "password": "12345678",
+      "phone": "",
+      "address": "",
+      "id": 5
+    },
+    {
+      "username": "Vishnu",
+      "email": "vishnu@gmail.com",
+      "password": "asdfasdf",
+      "phone": "908909887",
+      "address": "kinfra kakanjeri",
+      "role": "user",
+      "blocked": false,
+      "id": 6
+    }
+  ],
+  "categories": [
+    {
+      "id": "women",
+      "name": "Women",
+      "description": "Floral, fruity and gourmand signatures."
+    },
+    {
+      "id": "men",
+      "name": "Men",
+      "description": "Woody, aromatic and fresh classics."
+    },
+    {
+      "id": "unisex",
+      "name": "Unisex",
+      "description": "Fragrances that belong to everyone."
+    },
+    {
+      "id": "niche",
+      "name": "Niche",
+      "description": "Rare, collectible and artisan houses."
+    }
+  ],
+  "brands": [
+    {
+      "id": "chanel",
+      "name": "Chanel",
+      "country": "France",
+      "founded": 1910,
+      "description": "The Parisian house of timeless elegance, home to some of the most iconic fragrances ever created."
+    },
+    {
+      "id": "tom-ford",
+      "name": "Tom Ford",
+      "country": "USA",
+      "founded": 2006,
+      "description": "Bold, sensual and unapologetically luxurious compositions with rich, dark character."
+    },
+    {
+      "id": "byredo",
+      "name": "Byredo",
+      "country": "Sweden",
+      "founded": 2006,
+      "description": "A Stockholm perfume house known for memory-driven, minimalist scents."
+    },
+    {
+      "id": "amouage",
+      "name": "Amouage",
+      "country": "Oman",
+      "founded": 1983,
+      "description": "Opulent Omani perfumery crafted with precious ingredients and extraordinary depth."
+    },
+    {
+      "id": "dior",
+      "name": "Dior",
+      "country": "France",
+      "founded": 1947,
+      "description": "Couture heritage translated into fragrances of grace and modern confidence."
+    },
+    {
+      "id": "ysl",
+      "name": "Yves Saint Laurent",
+      "country": "France",
+      "founded": 1961,
+      "description": "Rebellious Parisian glamour, expressed through daring and liberated scents."
+    },
+    {
+      "id": "mfk",
+      "name": "Maison Francis Kurkdjian",
+      "country": "France",
+      "founded": 2009,
+      "description": "Contemporary haute parfumerie with radiant, unmistakable signatures."
+    },
+    {
+      "id": "gucci",
+      "name": "Gucci",
+      "country": "Italy",
+      "founded": 1921,
+      "description": "Italian creativity and romance captured in lush, expressive florals."
+    },
+    {
+      "id": "versace",
+      "name": "Versace",
+      "country": "Italy",
+      "founded": 1978,
+      "description": "Mediterranean glamour with vibrant, sun-drenched character."
+    },
+    {
+      "id": "armani",
+      "name": "Giorgio Armani",
+      "country": "Italy",
+      "founded": 1975,
+      "description": "Understated Italian sophistication with a refined, modern touch."
+    },
+    {
+      "id": "carolina-herrera",
+      "name": "Carolina Herrera",
+      "country": "Spain",
+      "founded": 1981,
+      "description": "Feminine, confident fragrances inspired by New York elegance."
+    },
+    {
+      "id": "jo-malone",
+      "name": "Jo Malone London",
+      "country": "UK",
+      "founded": 1994,
+      "description": "British simplicity: fresh, layerable scents inspired by nature."
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel",
+      "brandId": "chanel",
+      "category": "women",
+      "description": "A sparkling oriental with orange, jasmine and rose over a sensual trail of patchouli and vanilla.",
+      "notes": [
+        "Orange",
+        "Jasmine",
+        "Patchouli",
+        "Vanilla"
+      ],
+      "size": "100ml",
+      "price": 158,
+      "originalPrice": 175,
+      "image": "https://i.pinimg.com/1200x/ce/4b/fb/ce4bfb8fbe402e634787671571db7af5.jpg",
+      "rating": 4.8,
+      "reviews": 124,
+      "stock": 25,
+      "featured": true,
+      "bestseller": true,
+      "deletedAt": "2026-11-27T13:57:10.654Z"
+    },
+    {
+      "id": 2,
+      "name": "Vanilla Sex",
+      "brand": "Tom Ford",
+      "brandId": "tom-ford",
+      "category": "unisex",
+      "description": "A dark, intoxicating vanilla wrapped in coconut, amber and warm woods.",
+      "notes": [
+        "Coconut",
+        "Vanilla",
+        "Amber",
+        "Sandalwood"
+      ],
+      "size": "50ml",
+      "price": 178,
+      "originalPrice": 195,
+      "image": "https://i.pinimg.com/1200x/e4/45/c2/e445c2a5ecf803f27e3a8974b4dc84cc.jpg",
+      "rating": 4.9,
+      "reviews": 98,
+      "stock": 18,
+      "featured": true,
+      "bestseller": true
+    },
+    {
+      "id": 3,
+      "name": "Blanche",
+      "brand": "Byredo",
+      "brandId": "byredo",
+      "category": "niche",
+      "description": "Pure and luminous. White rose, peony and musk evoke freshly laundered linen.",
+      "notes": [
+        "White Rose",
+        "Peony",
+        "Musk",
+        "Sandalwood"
+      ],
+      "size": "100ml",
+      "price": 165,
+      "originalPrice": 165,
+      "image": "https://i.pinimg.com/736x/4e/c3/10/4ec3103f910180d9d8dfd7c114c0446a.jpg",
+      "rating": 4.8,
+      "reviews": 76,
+      "stock": 20,
+      "featured": true,
+      "bestseller": true
+    },
+    {
+      "id": 4,
+      "name": "Honour",
+      "brand": "Amouage",
+      "brandId": "amouage",
+      "category": "niche",
+      "description": "A radiant bouquet of tuberose, jasmine and orange blossom, grand and graceful.",
+      "notes": [
+        "Tuberose",
+        "Jasmine",
+        "Orange Blossom",
+        "Amber"
+      ],
+      "size": "100ml",
+      "price": 210,
+      "originalPrice": 230,
+      "image": "https://i.pinimg.com/736x/67/79/de/6779deb67e87749fc400cad5b2da5637.jpg",
+      "rating": 4.9,
+      "reviews": 62,
+      "stock": 12,
+      "featured": true,
+      "bestseller": true
+    },
+    {
+      "id": 5,
+      "name": "Sauvage",
+      "brand": "Dior",
+      "brandId": "dior",
+      "category": "men",
+      "description": "Raw and noble freshness with bergamot, pepper and a powerful ambroxan base.",
+      "notes": [
+        "Bergamot",
+        "Pepper",
+        "Ambroxan",
+        "Cedar"
+      ],
+      "image": "https://i.pinimg.com/736x/07/fb/39/07fb396e6df894ca0a97345533984293.jpg"
+    },
+    {
+      "id": 6,
+      "name": "Libre",
+      "brand": "Yves Saint Laurent",
+      "brandId": "ysl",
+      "category": "women",
+      "description": "The fragrance of freedom: lavender meets orange blossom with a warm vanilla heart.",
+      "notes": [
+        "Lavender",
+        "Orange Blossom",
+        "Vanilla",
+        "Musk"
+      ],
+      "size": "90ml",
+      "price": 142,
+      "originalPrice": 155,
+      "image": "https://images.unsplash.com/photo-1588405748880-12d1d2a59f75?w=800&q=80",
+      "rating": 4.7,
+      "reviews": 156,
+      "stock": 30,
+      "featured": true,
+      "bestseller": false
+    },
+    {
+      "id": 7,
+      "name": "Baccarat Rouge 540",
+      "brand": "Maison Francis Kurkdjian",
+      "brandId": "mfk",
+      "category": "niche",
+      "description": "Airy, luminous and mineral: jasmine and saffron on a woody amber cedar base.",
+      "notes": [
+        "Saffron",
+        "Jasmine",
+        "Amberwood",
+        "Cedar"
+      ],
+      "size": "70ml",
+      "price": 325,
+      "originalPrice": 350,
+      "image": "https://images.unsplash.com/photo-1615634260167-c8cdede054de?w=800&q=80",
+      "rating": 4.9,
+      "reviews": 187,
+      "stock": 8,
+      "featured": true,
+      "bestseller": true
+    },
+    {
+      "id": 8,
+      "name": "Bloom",
+      "brand": "Gucci",
+      "brandId": "gucci",
+      "category": "women",
+      "description": "A rich white floral garden of tuberose, jasmine and Rangoon creeper.",
+      "notes": [
+        "Tuberose",
+        "Jasmine",
+        "Rangoon Creeper"
+      ],
+      "size": "100ml",
+      "price": 120,
+      "originalPrice": 135,
+      "image": "https://images.unsplash.com/photo-1563170351-be82bc888aa4?w=800&q=80",
+      "rating": 4.5,
+      "reviews": 89,
+      "stock": 22,
+      "featured": false,
+      "bestseller": false
+    },
+    {
+      "id": 9,
+      "name": "Bright Crystal",
+      "brand": "Versace",
+      "brandId": "versace",
+      "category": "women",
+      "description": "Fresh and sparkling with pomegranate, peony and magnolia over soft musk.",
+      "notes": [
+        "Pomegranate",
+        "Peony",
+        "Magnolia",
+        "Musk"
+      ],
+      "size": "90ml",
+      "price": 95,
+      "originalPrice": 110,
+      "image": "https://images.unsplash.com/photo-1541643600914-78b084683601?w=800&q=80",
+      "rating": 4.4,
+      "reviews": 142,
+      "stock": 35,
+      "featured": false,
+      "bestseller": false
+    },
+    {
+      "id": 10,
+      "name": "My Way",
+      "brand": "Giorgio Armani",
+      "brandId": "armani",
+      "category": "women",
+      "description": "A floral journey of tuberose, orange blossom and jasmine with a creamy vanilla trail.",
+      "notes": [
+        "Orange Blossom",
+        "Tuberose",
+        "Vanilla",
+        "Cedar"
+      ],
+      "size": "90ml",
+      "price": 128,
+      "originalPrice": 140,
+      "image": "https://images.unsplash.com/photo-1594035910387-fea47794261f?w=800&q=80",
+      "rating": 4.6,
+      "reviews": 101,
+      "stock": 27,
+      "featured": false,
+      "bestseller": false
+    },
+    {
+      "id": 11,
+      "name": "Good Girl",
+      "brand": "Carolina Herrera",
+      "brandId": "carolina-herrera",
+      "category": "women",
+      "description": "Duality in a bottle: jasmine and tuberose against cocoa and tonka bean.",
+      "notes": [
+        "Jasmine",
+        "Tuberose",
+        "Cocoa",
+        "Tonka Bean"
+      ],
+      "size": "80ml",
+      "price": 130,
+      "originalPrice": 145,
+      "image": "https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?w=800&q=80",
+      "rating": 4.6,
+      "reviews": 133,
+      "stock": 24,
+      "featured": false,
+      "bestseller": false
+    },
+    {
+      "id": 12,
+      "name": "English Pear & Freesia",
+      "brand": "Jo Malone London",
+      "brandId": "jo-malone",
+      "category": "unisex",
+      "description": "Juicy autumn pear softened by freesia and rose, resting on amber and patchouli.",
+      "notes": [
+        "Pear",
+        "Freesia",
+        "Rose",
+        "Patchouli"
+      ],
+      "size": "100ml",
+      "price": 150,
+      "originalPrice": 150,
+      "image": "https://images.unsplash.com/photo-1523293182086-7651a899d37f?w=800&q=80",
+      "rating": 4.7,
+      "reviews": 94,
+      "stock": 16,
+      "featured": false,
+      "bestseller": false
+    },
+    {
+      "id": 13,
+      "name": "English Pear & Freesia",
+      "brand": "Jo Malone London",
+      "brandId": "jo-malone",
+      "category": "unisex",
+      "description": "Juicy autumn pear softened by freesia and rose, resting on amber and patchouli.",
+      "notes": [
+        "Pear",
+        "Freesia",
+        "Rose",
+        "Patchouli"
+      ],
+      "size": "100ml",
+      "price": 150,
+      "originalPrice": 150,
+      "image": "https://i.pinimg.com/736x/ca/24/de/ca24deb814e9aa439ecf3d9fe44785a5.jpg",
+      "rating": 4.7,
+      "reviews": 94,
+      "stock": 16,
+      "featured": false,
+      "bestseller": false
+    },
+    {
+      "id": 14,
+      "name": "Cedrat Boise",
+      "brand": "Chanel",
+      "brandId": "chanel",
+      "category": "men",
+      "description": "A sparkling oriental with orange, jasmine and rose over a sensual trail of patchouli and vanilla.",
+      "notes": [
+        "Orange",
+        "Jasmine",
+        "Patchouli",
+        "Vanilla"
+      ],
+      "price": 250,
+      "image": "https://i.pinimg.com/1200x/71/6e/cf/716ecf19f1803d40cd6aeef419cd9a32.jpg"
+    },
+    {
+      "id": 15,
+      "name": "Layton",
+      "brand": "Chanel",
+      "brandId": "chanel",
+      "category": "men",
+      "description": "A sparkling oriental with orange, jasmine and rose over a sensual trail of patchouli and vanilla.",
+      "notes": [
+        "Orange",
+        "Jasmine",
+        "Patchouli",
+        "Vanilla"
+      ],
+      "price": 100,
+      "image": "https://i.pinimg.com/736x/34/70/68/347068f3ecaf9edf751bfe463a13ff2b.jpg"
+    },
+    {
+      "id": 16,
+      "name": "Inderlude Man",
+      "brand": "Chanel",
+      "brandId": "chanel",
+      "category": "men",
+      "description": "A sparkling oriental with orange, jasmine and rose over a sensual trail of patchouli and vanilla.",
+      "notes": [
+        "Orange",
+        "Jasmine",
+        "Patchouli",
+        "Vanilla"
+      ],
+      "price": 120,
+      "image": "https://i.pinimg.com/736x/56/02/73/5602735506b4bfde7d8c500ab4d062fc.jpg"
+    },
+    {
+      "id": 17,
+      "name": "Mancera",
+      "brand": "Chanel",
+      "brandId": "chanel",
+      "category": "men",
+      "description": "A sparkling oriental with orange, jasmine and rose over a sensual trail of patchouli and vanilla.",
+      "notes": [
+        "Orange",
+        "Jasmine",
+        "Patchouli",
+        "Vanilla"
+      ],
+      "price": 130,
+      "image": "https://i.pinimg.com/736x/7f/50/31/7f5031677cd834219935e11b9b5d5e6a.jpg"
+    },
+    {
+      "id": 18,
+      "name": "Santal 33",
+      "brand": "Chanel",
+      "brandId": "chanel",
+      "category": "men",
+      "description": "A sparkling oriental with orange, jasmine and rose over a sensual trail of patchouli and vanilla.",
+      "notes": [
+        "Orange",
+        "Jasmine",
+        "Patchouli",
+        "Vanilla"
+      ],
+      "price": 220,
+      "image": "https://i.pinimg.com/736x/e2/f9/d4/e2f9d4cf7b581624fbf5fbfd51d96423.jpg"
+    },
+    {
+      "id": 19,
+      "name": "Moison Mergiela",
+      "brand": "Chanel",
+      "brandId": "chanel",
+      "category": "men",
+      "description": "A sparkling oriental with orange, jasmine and rose over a sensual trail of patchouli and vanilla.",
+      "notes": [
+        "Orange",
+        "Jasmine",
+        "Patchouli",
+        "Vanilla"
+      ],
+      "price": 200,
+      "image": "https://i.pinimg.com/736x/e8/ea/b2/e8eab201351f4c185a6ca5faad0b16cb.jpg"
+    },
+    {
+      "id": 20,
+      "name": "Acqua di parma",
+      "brand": "Chanel",
+      "brandId": "chanel",
+      "category": "women",
+      "description": "A sparkling oriental with orange, jasmine and rose over a sensual trail of patchouli and vanilla.",
+      "notes": [
+        "Orange",
+        "Jasmine",
+        "Patchouli",
+        "Vanilla"
+      ],
+      "price": 300,
+      "image": "https://i.pinimg.com/736x/20/cf/f5/20cff5d6b54ac23c034437bebb3aca38.jpg"
+    },
+    {
+      "id": 21,
+      "name": "Killian",
+      "brand": "Chanel",
+      "brandId": "chanel",
+      "category": "niche",
+      "description": "A sparkling oriental with orange, jasmine and rose over a sensual trail of patchouli and vanilla.",
+      "notes": [
+        "Orange",
+        "Jasmine",
+        "Patchouli",
+        "Vanilla"
+      ],
+      "price": 100,
+      "image": "https://i.pinimg.com/736x/7c/d2/fd/7cd2fd8b2682aa639c9b1ea98e6c14fc.jpg"
+    },
+    {
+      "id": 22,
+      "name": "Sise effect",
+      "brand": "Chanel",
+      "brandId": "chanel",
+      "category": "niche",
+      "description": "A sparkling oriental with orange, jasmine and rose over a sensual trail of patchouli and vanilla.",
+      "notes": [
+        "Orange",
+        "Jasmine",
+        "Patchouli",
+        "Vanilla"
+      ],
+      "price": 150,
+      "image": "https://i.pinimg.com/736x/13/a1/09/13a109360d525b03a4044b8054b4ef34.jpg"
+    },
+    {
+      "id": 23,
+      "name": "Le labo",
+      "brand": "Chanel",
+      "brandId": "chanel",
+      "category": "niche",
+      "description": "A sparkling oriental with orange, jasmine and rose over a sensual trail of patchouli and vanilla.",
+      "notes": [
+        "Orange",
+        "Jasmine",
+        "Patchouli",
+        "Vanilla"
+      ],
+      "price": 142,
+      "image": "https://i.pinimg.com/736x/98/13/61/9813613bb617e8e282aa3865ac93304b.jpg"
+    },
+    {
+      "id": 24,
+      "name": "Perfums de Marly",
+      "brand": "Chanel",
+      "brandId": "chanel",
+      "category": "women",
+      "description": "A sparkling oriental with orange, jasmine and rose over a sensual trail of patchouli and vanilla.",
+      "notes": [
+        "Orange",
+        "Jasmine",
+        "Patchouli",
+        "Vanilla"
+      ],
+      "price": 158,
+      "image": "https://i.pinimg.com/736x/f2/ec/23/f2ec23641236bab03c3976e84105e48e.jpg"
+    },
+    {
+      "id": 25,
+      "name": "Angel Dust",
+      "brand": "Chanel",
+      "brandId": "chanel",
+      "category": "unisex",
+      "description": "A sparkling oriental with orange, jasmine and rose over a sensual trail of patchouli and vanilla.",
+      "notes": [
+        "Orange",
+        "Jasmine",
+        "Patchouli",
+        "Vanilla"
+      ],
+      "price": 165,
+      "image": "https://i.pinimg.com/1200x/23/25/bb/2325bbb29d8331247845b09d5e75de49.jpg"
+    },
+    {
+      "id": 26,
+      "name": "Raw Bourbon",
+      "brand": "Chanel",
+      "brandId": "chanel",
+      "category": "unisex",
+      "description": "A sparkling oriental with orange, jasmine and rose over a sensual trail of patchouli and vanilla.",
+      "notes": [
+        "Orange",
+        "Jasmine",
+        "Patchouli",
+        "Vanilla"
+      ],
+      "price": 210,
+      "image": "https://i.pinimg.com/1200x/80/1e/e9/801ee9bdb1fc954a044247b6cb308d21.jpg"
+    },
+    {
+      "id": 27,
+      "name": "Vanille Antique",
+      "brand": "Chanel",
+      "brandId": "chanel",
+      "category": "unisex",
+      "description": "A sparkling oriental with orange, jasmine and rose over a sensual trail of patchouli and vanilla.",
+      "notes": [
+        "Orange",
+        "Jasmine",
+        "Patchouli",
+        "Vanilla"
+      ],
+      "price": 220,
+      "image": "https://i.pinimg.com/1200x/e4/3e/2e/e43e2e9f0944fe70e736316c22467ef0.jpg"
+    },
+    {
+      "id": 28,
+      "name": "Edan-Roc",
+      "brand": "Chanel",
+      "brandId": "chanel",
+      "category": "women",
+      "description": "A sparkling oriental with orange, jasmine and rose over a sensual trail of patchouli and vanilla.",
+      "notes": [
+        "Orange",
+        "Jasmine",
+        "Patchouli",
+        "Vanilla"
+      ],
+      "price": 128,
+      "image": "https://i.pinimg.com/736x/b0/44/64/b04464e8bc6acc4088e25f70540e4a8d.jpg"
+    },
+    {
+      "id": 29,
+      "name": "D&G",
+      "brand": "Chanel",
+      "brandId": "chanel",
+      "category": "women",
+      "description": "A sparkling oriental with orange, jasmine and rose over a sensual trail of patchouli and vanilla.",
+      "notes": [
+        "Orange",
+        "Jasmine",
+        "Patchouli",
+        "Vanilla"
+      ],
+      "price": 250,
+      "image": "https://i.pinimg.com/736x/f5/9c/cd/f59ccd60860781e942579b17a50b5a93.jpg"
+    }
+  ],
+  "orders": [
+    {
+      "userId": 2,
+      "email": "renakp20077@gmail.com",
+      "items": [
+        {
+          "id": 2,
+          "name": "Vanilla Sex",
+          "brand": "Tom Ford",
+          "brandId": "tom-ford",
+          "price": 178,
+          "image": "https://pin.it/47g9kGfr3",
+          "stock": 18,
+          "quantity": 1
+        },
+        {
+          "id": 1,
+          "name": "Coco Mademoiselle",
+          "brand": "Chanel",
+          "brandId": "chanel",
+          "price": 158,
+          "image": "https://i.pinimg.com/1200x/ce/4b/fb/ce4bfb8fbe402e634787671571db7af5.jpg",
+          "stock": 25,
+          "quantity": 1
+        }
+      ],
+      "subtotal": 336,
+      "shipping": 0,
+      "total": 336,
+      "shippingInfo": {
+        "fullName": "rena",
+        "phone": "234545678988888",
+        "address": "edrfghjkl;",
+        "city": "edrftgyhujikol",
+        "zip": "678975",
+        "payment": "Cash on Delivery"
+      },
+      "status": "Processing",
+      "date": "2026-11-17T12:47:29.820Z",
+      "id": 1
+    },
+    {
+      "userId": 2,
+      "email": "renakp20077@gmail.com",
+      "items": [
+        {
+          "id": 14,
+          "name": "Cedrat Boise",
+          "brand": "Chanel",
+          "brandId": "chanel",
+          "price": 0,
+          "image": "https://i.pinimg.com/1200x/71/6e/cf/716ecf19f1803d40cd6aeef419cd9a32.jpg",
+          "stock": 99,
+          "quantity": 1
+        }
+      ],
+      "subtotal": 0,
+      "shipping": 0,
+      "total": 0,
+      "shippingInfo": {
+        "fullName": "rena",
+        "phone": "0000000000",
+        "address": "kaids",
+        "city": "cvgbhnj",
+        "zip": "123414",
+        "payment": "Cash on Delivery"
+      },
+      "status": "Processing",
+      "date": "2026-11-18T04:39:18.395Z",
+      "id": 2
+    },
+    {
+      "userId": 3,
+      "email": "lena20077@gmail.com",
+      "items": [
+        {
+          "id": 1,
+          "name": "Coco Mademoiselle",
+          "brand": "Chanel",
+          "brandId": "chanel",
+          "price": 158,
+          "image": "https://i.pinimg.com/1200x/ce/4b/fb/ce4bfb8fbe402e634787671571db7af5.jpg",
+          "stock": 25,
+          "quantity": 1
+        }
+      ],
+      "subtotal": 158,
+      "shipping": 0,
+      "total": 158,
+      "shippingInfo": {
+        "fullName": "lena",
+        "phone": "9190897890",
+        "address": "kaipalli(H)Nilampur",
+        "city": "nilampur",
+        "zip": "678756",
+        "payment": "Cash on Delivery"
+      },
+      "status": "Processing",
+      "date": "2026-11-18T05:18:02.714Z",
+      "id": 3
+    },
+    {
+      "userId": 4,
+      "email": "hiba@gmail.com",
+      "items": [
+        {
+          "id": 1,
+          "name": "Coco Mademoiselle",
+          "brand": "Chanel",
+          "brandId": "chanel",
+          "price": 158,
+          "image": "https://i.pinimg.com/1200x/ce/4b/fb/ce4bfb8fbe402e634787671571db7af5.jpg",
+          "stock": 25,
+          "quantity": 2
+        },
+        {
+          "id": 8,
+          "name": "Bloom",
+          "brand": "Gucci",
+          "brandId": "gucci",
+          "price": 120,
+          "image": "https://images.unsplash.com/photo-1563170351-be82bc888aa4?w=800&q=80",
+          "stock": 22,
+          "quantity": 1
+        }
+      ],
+      "subtotal": 436,
+      "shipping": 0,
+      "total": 436,
+      "shippingInfo": {
+        "fullName": "hiba",
+        "phone": "908909887",
+        "address": "kaipalli (h)",
+        "city": "nilampur",
+        "zip": "678787",
+        "payment": "Cash on Delivery"
+      },
+      "status": "Processing",
+      "date": "2026-11-18T05:47:02.039Z",
+      "id": 4
+    },
+    {
+      "userId": 4,
+      "email": "hiba@gmail.com",
+      "items": [
+        {
+          "id": 8,
+          "name": "Bloom",
+          "brand": "Gucci",
+          "brandId": "gucci",
+          "price": 120,
+          "image": "https://images.unsplash.com/photo-1563170351-be82bc888aa4?w=800&q=80",
+          "stock": 22,
+          "quantity": 1
+        },
+        {
+          "id": 1,
+          "name": "Coco Mademoiselle",
+          "brand": "Chanel",
+          "brandId": "chanel",
+          "price": 158,
+          "image": "https://i.pinimg.com/1200x/ce/4b/fb/ce4bfb8fbe402e634787671571db7af5.jpg",
+          "stock": 25,
+          "quantity": 1
+        }
+      ],
+      "subtotal": 278,
+      "shipping": 0,
+      "total": 278,
+      "shippingInfo": {
+        "fullName": "hiba",
+        "phone": "23456232435",
+        "address": "vhbnc m,",
+        "city": "c vbnm",
+        "zip": "54354",
+        "payment": "Cash on Delivery"
+      },
+      "status": "Processing",
+      "date": "2026-11-18T06:11:13.107Z",
+      "id": 5
+    }
+  ],
+  "contacts": [],
+  "newsletter": [],
+  "wishList": [
+    {
+      "userId": 5,
+      "productId": 2,
+      "product": {
+        "id": 2,
+        "name": "Vanilla Sex",
+        "brand": "Tom Ford",
+        "brandId": "tom-ford",
+        "category": "unisex",
+        "description": "A dark, intoxicating vanilla wrapped in coconut, amber and warm woods.",
+        "notes": [
+          "Coconut",
+          "Vanilla",
+          "Amber",
+          "Sandalwood"
+        ],
+        "size": "50ml",
+        "price": 178,
+        "originalPrice": 195,
+        "image": "https://i.pinimg.com/1200x/e4/45/c2/e445c2a5ecf803f27e3a8974b4dc84cc.jpg",
+        "rating": 4.9,
+        "reviews": 98,
+        "stock": 18,
+        "featured": true,
+        "bestseller": true
+      },
+      "id": 1
+    },
+    {
+      "userId": 4,
+      "productId": 3,
+      "product": {
+        "id": 3,
+        "name": "Blanche",
+        "brand": "Byredo",
+        "brandId": "byredo",
+        "category": "niche",
+        "description": "Pure and luminous. White rose, peony and musk evoke freshly laundered linen.",
+        "notes": [
+          "White Rose",
+          "Peony",
+          "Musk",
+          "Sandalwood"
+        ],
+        "size": "100ml",
+        "price": 165,
+        "originalPrice": 165,
+        "image": "https://i.pinimg.com/736x/4e/c3/10/4ec3103f910180d9d8dfd7c114c0446a.jpg",
+        "rating": 4.8,
+        "reviews": 76,
+        "stock": 20,
+        "featured": true,
+        "bestseller": true
+      },
+      "id": 2
+    },
+    {
+      "userId": 4,
+      "productId": 8,
+      "product": {
+        "id": 8,
+        "name": "Bloom",
+        "brand": "Gucci",
+        "brandId": "gucci",
+        "category": "women",
+        "description": "A rich white floral garden of tuberose, jasmine and Rangoon creeper.",
+        "notes": [
+          "Tuberose",
+          "Jasmine",
+          "Rangoon Creeper"
+        ],
+        "size": "100ml",
+        "price": 120,
+        "originalPrice": 135,
+        "image": "https://images.unsplash.com/photo-1563170351-be82bc888aa4?w=800&q=80",
+        "rating": 4.5,
+        "reviews": 89,
+        "stock": 22,
+        "featured": false,
+        "bestseller": false
+      },
+      "id": 3
+    }
+  ],
+  "carts": [
+    {
+      "userId": 4,
+      "productId": 3,
+      "product": {
+        "id": 3,
+        "name": "Blanche",
+        "brand": "Byredo",
+        "brandId": "byredo",
+        "category": "niche",
+        "description": "Pure and luminous. White rose, peony and musk evoke freshly laundered linen.",
+        "notes": [
+          "White Rose",
+          "Peony",
+          "Musk",
+          "Sandalwood"
+        ],
+        "size": "100ml",
+        "price": 165,
+        "originalPrice": 165,
+        "image": "https://i.pinimg.com/736x/4e/c3/10/4ec3103f910180d9d8dfd7c114c0446a.jpg",
+        "rating": 4.8,
+        "reviews": 76,
+        "stock": 20,
+        "featured": true,
+        "bestseller": true
+      },
+      "quantity": 1,
+      "id": 1
+    },
+    {
+      "userId": 6,
+      "productId": 2,
+      "product": {
+        "id": 2,
+        "name": "Vanilla Sex",
+        "brand": "Tom Ford",
+        "brandId": "tom-ford",
+        "category": "unisex",
+        "description": "A dark, intoxicating vanilla wrapped in coconut, amber and warm woods.",
+        "notes": [
+          "Coconut",
+          "Vanilla",
+          "Amber",
+          "Sandalwood"
+        ],
+        "size": "50ml",
+        "price": 178,
+        "originalPrice": 195,
+        "image": "https://i.pinimg.com/1200x/e4/45/c2/e445c2a5ecf803f27e3a8974b4dc84cc.jpg",
+        "rating": 4.9,
+        "reviews": 98,
+        "stock": 18,
+        "featured": true,
+        "bestseller": true
+      },
+      "quantity": 3,
+      "id": 2
+    }
+  ],
+  "admins": [
+    {
+      "id": 1,
+      "name": "Parfumanto Admin",
+      "email": "admin@parfumanto.com",
+      "password": "admin123",
+      "role": "admin"
+    }
+  ]
+}

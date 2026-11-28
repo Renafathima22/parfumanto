@@ -1,0 +1,7 @@
+import { NavLink, Outlet, useNavigate } from 'react-router-dom';
+import { LayoutDashboard, Package, Users, ShoppingBag, LogOut, Store, Menu, Trash2 } from 'lucide-react';
+import { useDispatch } from 'react-redux';import { logout } from '../../redux/authSlice';import { useState } from 'react';
+const links=[['/admin',LayoutDashboard,'Dashboard'],['/admin/products',Package,'Products'],['/admin/deleted-products',Trash2,'Deleted Products'],['/admin/users',Users,'Users'],['/admin/orders',ShoppingBag,'Orders']];
+export default function AdminLayout(){const [open,setOpen]=useState(false);const dispatch=useDispatch(),navigate=useNavigate();function signOut(){dispatch(logout());navigate('/admin/login')}
+ return <div className="admin-shell"><aside className={`admin-sidebar ${open?'open':''}`}><div className="admin-brand"><span className="admin-mark small">P</span><div><strong>PARFUMANTO</strong><small>ADMIN STUDIO</small></div></div><nav>{links.map(([to,Icon,label])=><NavLink key={to} to={to} end={to==='/admin'} onClick={()=>setOpen(false)}><Icon size={18}/>{label}</NavLink>)}</nav><div className="admin-side-bottom"><a href="/" target="_blank" rel="noreferrer"><Store size={17}/> View storefront</a><button onClick={signOut}><LogOut size={17}/> Sign out</button></div></aside><div className="admin-main"><header className="admin-topbar"><button className="admin-menu" onClick={()=>setOpen(v=>!v)}><Menu/></button><span>Admin workspace</span><div className="admin-avatar">A</div></header><main className="admin-content"><Outlet/></main></div></div>
+}
